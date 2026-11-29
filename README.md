@@ -57,6 +57,9 @@
   <a href="https://github.com/Rivanfirdausa123/instrument-cluster">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=Rivanfirdausa123&repo=instrument-cluster&theme=tokyonight&hide_border=true&border_radius=10" alt="instrument-cluster"/>
   </a>
+  <a href="https://github.com/Rivanfirdausa123/climate-panel">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Rivanfirdausa123&repo=climate-panel&theme=tokyonight&hide_border=true&border_radius=10" alt="climate-panel"/>
+  </a>
 </p>
 
 ### 💻 C/C++ Projects
