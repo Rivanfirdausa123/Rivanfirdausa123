@@ -29,6 +29,8 @@
   <img src="https://img.shields.io/badge/Yocto-1E6FB8?style=for-the-badge" alt="Yocto"/>
   <img src="https://img.shields.io/badge/Buildroot-FF9E1B?style=for-the-badge" alt="Buildroot"/>
   <img src="https://img.shields.io/badge/Arm-0091BD?style=for-the-badge&logo=arm&logoColor=white" alt="Arm"/>
+  <img src="https://img.shields.io/badge/Qt-41CD52?style=for-the-badge&logo=qt&logoColor=white" alt="Qt"/>
+  <img src="https://img.shields.io/badge/CAN_bus-E2001A?style=for-the-badge" alt="CAN bus"/>
   <img src="https://img.shields.io/badge/CMake-E34F26?style=for-the-badge&logo=cmake&logoColor=white" alt="CMake"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
   <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash"/>
@@ -46,6 +48,14 @@
   </a>
   <a href="https://github.com/Rivanfirdausa123/bao-demos">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=Rivanfirdausa123&repo=bao-demos&theme=tokyonight&hide_border=true&border_radius=10" alt="bao-demos"/>
+  </a>
+</p>
+
+### 🚗 Automotive Projects
+
+<p align="center">
+  <a href="https://github.com/Rivanfirdausa123/instrument-cluster">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Rivanfirdausa123&repo=instrument-cluster&theme=tokyonight&hide_border=true&border_radius=10" alt="instrument-cluster"/>
   </a>
 </p>
 
