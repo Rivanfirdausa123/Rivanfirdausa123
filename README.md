@@ -1,11 +1,13 @@
 ## Hi, I'm Rivan
 
-Embedded engineer working with microcontrollers, RTOS and embedded Linux, mostly in C and C++. Computer Engineering graduate from PENS (Politeknik Elektronika Negeri Surabaya).
+Embedded engineer who likes code that sits close to the hardware. Computer Engineering graduate from PENS (Politeknik Elektronika Negeri Surabaya).
 
-These days I'm exploring the Bao hypervisor on the Toradex Verdin iMX8M Plus. Outside of work I build automotive HMI demos in Qt and small games in C++.
+<img src="assets/dot-green.svg" width="9" height="9" alt="">&nbsp; **Now** &nbsp;·&nbsp; bringing up the Bao hypervisor on a Toradex Verdin iMX8M Plus  
+<img src="assets/dot-blue.svg" width="9" height="9" alt="">&nbsp; **Day to day** &nbsp;·&nbsp; microcontrollers, RTOS and embedded Linux, in C and C++  
+<img src="assets/dot-green.svg" width="9" height="9" alt="">&nbsp; **Off hours** &nbsp;·&nbsp; automotive HMI demos in Qt and small C++ games  
+<img src="assets/dot-blue.svg" width="9" height="9" alt="">&nbsp; **Into** &nbsp;·&nbsp; PCB design, robotics, IoT
 
-**Tools:** C, C++, STM32, FreeRTOS, Zephyr, Yocto, Buildroot, Arm, Qt/QML, CAN, CMake, Git, Bash  
-**Interests:** PCB design, robotics, IoT
+<sub>C &nbsp;·&nbsp; C++ &nbsp;·&nbsp; STM32 &nbsp;·&nbsp; FreeRTOS &nbsp;·&nbsp; Zephyr &nbsp;·&nbsp; Yocto &nbsp;·&nbsp; Buildroot &nbsp;·&nbsp; Arm &nbsp;·&nbsp; Qt/QML &nbsp;·&nbsp; CAN &nbsp;·&nbsp; CMake &nbsp;·&nbsp; Git &nbsp;·&nbsp; Bash</sub>
 
 <img src="assets/rule.svg" width="100%" height="4" alt="">
 
