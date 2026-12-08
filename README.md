@@ -72,6 +72,13 @@ These days I'm exploring the Bao hypervisor on the Toradex Verdin iMX8M Plus. Ou
   </tr>
 </table>
 
+### <img src="assets/mark-green.svg" width="14" height="14" alt=""> Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rivanfirdausa123/rivanfirdausa123/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/Rivanfirdausa123/rivanfirdausa123/output/snake-light.svg" width="100%" alt="Contribution graph being eaten by a snake">
+</picture>
+
 <br>
 
 <sub>LinkedIn: Rivan Muhammad Firdausa</sub>
