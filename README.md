@@ -1,6 +1,10 @@
-<h2 align="center">Hi, I'm Rivan</h2>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+    <img src="assets/header-light.svg" width="640" alt="Hi, I'm Rivan">
+  </picture>
+</p>
 <p align="center"><sub>EMBEDDED ENGINEER &nbsp;·&nbsp; C / C++ &nbsp;·&nbsp; RTOS &nbsp;·&nbsp; EMBEDDED LINUX</sub></p>
-<p align="center"><img src="assets/leds.svg" alt=""></p>
 
 Embedded engineer who likes code that sits close to the hardware. Computer Engineering graduate from PENS (Politeknik Elektronika Negeri Surabaya).
 
