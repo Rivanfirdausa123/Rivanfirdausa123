@@ -1,7 +1,7 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=190&section=header&text=Hi,%20I'm%20Rivan%20👋&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=Embedded%20Engineer&descSize=18&descAlignY=58" width="100%" alt="header"/>
+<img src="./assets/header.svg" width="100%" alt="header"/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=7AA2F7&center=true&vCenter=true&width=620&lines=Embedded+Engineer;Microcontrollers+%C2%B7+RTOS+%C2%B7+Embedded+Linux;Exploring+hypervisors+on+Arm;Writing+C+and+C%2B%2B+close+to+the+metal" alt="typing intro"/>
+  <img src="./assets/typing.svg" alt="typing intro"/>
 </p>
 
 ---
@@ -44,10 +44,10 @@
 
 <p align="center">
   <a href="https://github.com/Rivanfirdausa123/bao-verdin-imx8mp-workspace">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Rivanfirdausa123&repo=bao-verdin-imx8mp-workspace&theme=tokyonight&hide_border=true&border_radius=10" alt="bao-verdin-imx8mp-workspace"/>
+    <img src="./assets/pin-bao-verdin-imx8mp-workspace.svg" alt="bao-verdin-imx8mp-workspace"/>
   </a>
   <a href="https://github.com/Rivanfirdausa123/bao-demos">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Rivanfirdausa123&repo=bao-demos&theme=tokyonight&hide_border=true&border_radius=10" alt="bao-demos"/>
+    <img src="./assets/pin-bao-demos.svg" alt="bao-demos"/>
   </a>
 </p>
 
@@ -55,10 +55,10 @@
 
 <p align="center">
   <a href="https://github.com/Rivanfirdausa123/instrument-cluster">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Rivanfirdausa123&repo=instrument-cluster&theme=tokyonight&hide_border=true&border_radius=10" alt="instrument-cluster"/>
+    <img src="./assets/pin-instrument-cluster.svg" alt="instrument-cluster"/>
   </a>
   <a href="https://github.com/Rivanfirdausa123/climate-panel">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Rivanfirdausa123&repo=climate-panel&theme=tokyonight&hide_border=true&border_radius=10" alt="climate-panel"/>
+    <img src="./assets/pin-climate-panel.svg" alt="climate-panel"/>
   </a>
 </p>
 
@@ -66,7 +66,7 @@
 
 <p align="center">
   <a href="https://github.com/Rivanfirdausa123/techcalc">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Rivanfirdausa123&repo=techcalc&theme=tokyonight&hide_border=true&border_radius=10" alt="techcalc"/>
+    <img src="./assets/pin-techcalc.svg" alt="techcalc"/>
   </a>
 </p>
 
@@ -74,10 +74,10 @@
 
 <p align="center">
   <a href="https://github.com/Rivanfirdausa123/tetrisgame">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Rivanfirdausa123&repo=tetrisgame&theme=tokyonight&hide_border=true&border_radius=10" alt="tetrisgame"/>
+    <img src="./assets/pin-tetrisgame.svg" alt="tetrisgame"/>
   </a>
   <a href="https://github.com/Rivanfirdausa123/catflap">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Rivanfirdausa123&repo=catflap&theme=tokyonight&hide_border=true&border_radius=10" alt="catflap"/>
+    <img src="./assets/pin-catflap.svg" alt="catflap"/>
   </a>
 </p>
 
@@ -86,12 +86,12 @@
 ## 📊 GitHub stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Rivanfirdausa123&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10&custom_title=GitHub%20Stats" height="170" alt="stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rivanfirdausa123&layout=compact&theme=tokyonight&hide_border=true&border_radius=10" height="170" alt="top languages"/>
+  <img src="./assets/stats.svg" height="170" alt="stats"/>
+  <img src="./assets/top-langs.svg" height="170" alt="top languages"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Rivanfirdausa123&theme=tokyonight&hide_border=true&border_radius=10" alt="streak"/>
+  <img src="./assets/streak.svg" alt="streak"/>
 </p>
 
 ---
@@ -102,4 +102,4 @@
   <img src="https://img.shields.io/badge/LinkedIn-Rivan_Muhammad_Firdausa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=110&section=footer" width="100%" alt="footer"/>
+<img src="./assets/footer.svg" width="100%" alt="footer"/>
