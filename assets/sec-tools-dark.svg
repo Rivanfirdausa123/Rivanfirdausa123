@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="54" viewBox="0 0 860 54" role="img" aria-label="C / C++">
+<style>
+text { font-family: 'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace; fill: #e6edf3; }
+.m { fill: #8b949e; }
+.a { fill: #f0883e; }
+.ln { stroke: #8b949e; fill: none; }
+.fn { stroke: #30363d; fill: none; }
+.ac { stroke: #f0883e; fill: none; }
+</style>
+<rect x="2" y="17" width="34" height="28" class="ln" stroke-width="1.5"/>
+<circle cx="28" cy="25" r="2.2" class="ln"/><circle cx="28" cy="37" r="2.2" class="ln"/>
+<text x="19" y="13" font-size="9" font-weight="400" text-anchor="middle" class="m">J3</text>
+<line x1="36" y1="31" x2="70" y2="31" class="ln" stroke-width="1.5"/>
+<path d="M70 31 L82 18 H174 V44 H82 Z" class="ac" stroke-width="1.5"/>
+<text x="128.0" y="36" font-size="14" font-weight="700" text-anchor="middle" class="a" letter-spacing="2">C / C++</text>
+<line x1="174" y1="31" x2="780.2" y2="31" class="ln"/>
+<text x="836" y="35" font-size="11" font-weight="400" text-anchor="end" class="m">1 repo</text>
+<circle cx="780.2" cy="31" r="3.2" fill="#8b949e"/>
+</svg>
