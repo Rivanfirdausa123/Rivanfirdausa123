@@ -1,105 +1,44 @@
-<img src="./assets/header.svg" width="100%" alt="header"/>
+### Rivan Muhammad Firdausa
 
-<p align="center">
-  <img src="./assets/typing.svg" alt="typing intro"/>
+Embedded engineer. Most of my time goes into microcontrollers, RTOS and embedded Linux, written in C and C++ close to the hardware.
+
+Right now I'm bringing up the [Bao hypervisor](https://github.com/bao-project/bao-hypervisor) on a Toradex Verdin iMX8M Plus, running Linux and FreeRTOS side by side. Outside of that I build automotive HMI demos in Qt and the occasional small game in C++.
+
+Computer Engineering (Applied Bachelor's), PENS – Politeknik Elektronika Negeri Surabaya.
+
+#### Hypervisor
+
+- [bao-verdin-imx8mp-workspace](https://github.com/Rivanfirdausa123/bao-verdin-imx8mp-workspace): Bao workspace for the Verdin iMX8M Plus with Linux and FreeRTOS guests.
+- [bao-demos](https://github.com/Rivanfirdausa123/bao-demos): demo setups for baremetal, Linux + FreeRTOS, Linux + Zephyr and Torizon OS + FreeRTOS.
+
+#### Automotive
+
+[instrument-cluster](https://github.com/Rivanfirdausa123/instrument-cluster): Qt 6 / QML cluster fed from SocketCAN and decoded with a custom DBC. It comes with a driving simulator and telemetry bridges for BeamNG, LFS and ETS2.
+
+<a href="https://github.com/Rivanfirdausa123/instrument-cluster"><img src="https://raw.githubusercontent.com/Rivanfirdausa123/instrument-cluster/main/docs/driving.png" width="100%" alt="Instrument cluster while driving"></a>
+
+[climate-panel](https://github.com/Rivanfirdausa123/climate-panel): dual-zone HVAC panel in Qt 6 / QML. Settings go out as CAN frames, and a simulated HVAC unit answers with the cabin temperature.
+
+<a href="https://github.com/Rivanfirdausa123/climate-panel"><img src="https://raw.githubusercontent.com/Rivanfirdausa123/climate-panel/main/docs/auto.png" width="100%" alt="Climate panel in auto mode"></a>
+
+#### Other things I've made
+
+- [techcalc](https://github.com/Rivanfirdausa123/techcalc): engineering calculator for students (expressions, number bases, units, electronics). C++17, Dear ImGui, SDL2.
+- [tetrisgame](https://github.com/Rivanfirdausa123/tetrisgame): falling-block puzzle game in C++17 and SDL2.
+- [catflap](https://github.com/Rivanfirdausa123/catflap): one-button arcade game about a flying cat, C++17 and SDL2.
+
+<p>
+  <a href="https://github.com/Rivanfirdausa123/techcalc"><img src="https://raw.githubusercontent.com/Rivanfirdausa123/techcalc/main/docs/calculator.png" height="220" alt="techcalc"></a>
+  <a href="https://github.com/Rivanfirdausa123/tetrisgame"><img src="https://raw.githubusercontent.com/Rivanfirdausa123/tetrisgame/main/docs/gameplay.png" height="220" alt="tetrisgame"></a>
+  <a href="https://github.com/Rivanfirdausa123/catflap"><img src="https://raw.githubusercontent.com/Rivanfirdausa123/catflap/main/docs/gameplay.png" height="220" alt="catflap"></a>
 </p>
 
----
+#### Tools
 
-## 🙋‍♂️ About me
+C, C++, STM32, FreeRTOS, Zephyr, Yocto, Buildroot, Arm, Qt/QML, CAN, CMake, Git, Bash.
 
-- 💼 Working as an **Embedded Engineer**
-- 🎓 Graduated in **Computer Engineering** (Applied Bachelor's) from **PENS**, Politeknik Elektronika Negeri Surabaya
-- 🔧 Day to day: microcontrollers, RTOS, and embedded Linux
-- 🧠 Exploring the **Bao hypervisor** on the Toradex Verdin iMX8M Plus
-- 🎮 Writing small C++ games for fun
-- 🌱 Interested in PCB design, robotics, and IoT
+Also interested in PCB design, robotics and IoT.
 
----
+#### Contact
 
-## 🛠️ Tech stack
-
-<p align="center">
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C"/>
-  <img src="https://img.shields.io/badge/C++-F34B7D?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
-  <img src="https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white" alt="STM32"/>
-  <img src="https://img.shields.io/badge/FreeRTOS-2EA44F?style=for-the-badge" alt="FreeRTOS"/>
-  <img src="https://img.shields.io/badge/Zephyr-7929D2?style=for-the-badge" alt="Zephyr"/>
-  <img src="https://img.shields.io/badge/Embedded_Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Embedded Linux"/>
-  <img src="https://img.shields.io/badge/Yocto-1E6FB8?style=for-the-badge" alt="Yocto"/>
-  <img src="https://img.shields.io/badge/Buildroot-FF9E1B?style=for-the-badge" alt="Buildroot"/>
-  <img src="https://img.shields.io/badge/Arm-0091BD?style=for-the-badge&logo=arm&logoColor=white" alt="Arm"/>
-  <img src="https://img.shields.io/badge/Qt-41CD52?style=for-the-badge&logo=qt&logoColor=white" alt="Qt"/>
-  <img src="https://img.shields.io/badge/CAN_bus-E2001A?style=for-the-badge" alt="CAN bus"/>
-  <img src="https://img.shields.io/badge/CMake-E34F26?style=for-the-badge&logo=cmake&logoColor=white" alt="CMake"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash"/>
-</p>
-
----
-
-## 🚀 Projects
-
-### 🧠 Hypervisor & OS
-
-<p align="center">
-  <a href="https://github.com/Rivanfirdausa123/bao-verdin-imx8mp-workspace">
-    <img src="./assets/pin-bao-verdin-imx8mp-workspace.svg" alt="bao-verdin-imx8mp-workspace"/>
-  </a>
-  <a href="https://github.com/Rivanfirdausa123/bao-demos">
-    <img src="./assets/pin-bao-demos.svg" alt="bao-demos"/>
-  </a>
-</p>
-
-### 🚗 Automotive Projects
-
-<p align="center">
-  <a href="https://github.com/Rivanfirdausa123/instrument-cluster">
-    <img src="./assets/pin-instrument-cluster.svg" alt="instrument-cluster"/>
-  </a>
-  <a href="https://github.com/Rivanfirdausa123/climate-panel">
-    <img src="./assets/pin-climate-panel.svg" alt="climate-panel"/>
-  </a>
-</p>
-
-### 💻 C/C++ Projects
-
-<p align="center">
-  <a href="https://github.com/Rivanfirdausa123/techcalc">
-    <img src="./assets/pin-techcalc.svg" alt="techcalc"/>
-  </a>
-</p>
-
-### 🎮 Games
-
-<p align="center">
-  <a href="https://github.com/Rivanfirdausa123/tetrisgame">
-    <img src="./assets/pin-tetrisgame.svg" alt="tetrisgame"/>
-  </a>
-  <a href="https://github.com/Rivanfirdausa123/catflap">
-    <img src="./assets/pin-catflap.svg" alt="catflap"/>
-  </a>
-</p>
-
----
-
-## 📊 GitHub stats
-
-<p align="center">
-  <img src="./assets/stats.svg" height="170" alt="stats"/>
-  <img src="./assets/top-langs.svg" height="170" alt="top languages"/>
-</p>
-
-<p align="center">
-  <img src="./assets/streak.svg" alt="streak"/>
-</p>
-
----
-
-## 📫 Contact
-
-<p align="center">
-  <img src="https://img.shields.io/badge/LinkedIn-Rivan_Muhammad_Firdausa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</p>
-
-<img src="./assets/footer.svg" width="100%" alt="footer"/>
+LinkedIn: Rivan Muhammad Firdausa
