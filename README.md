@@ -7,67 +7,67 @@ These days I'm exploring the Bao hypervisor on the Toradex Verdin iMX8M Plus. Ou
 **Tools:** C, C++, STM32, FreeRTOS, Zephyr, Yocto, Buildroot, Arm, Qt/QML, CAN, CMake, Git, Bash  
 **Interests:** PCB design, robotics, IoT
 
-<br>
+<img src="assets/rule.svg" width="100%" height="4" alt="">
 
-### Hypervisor & OS
+### <img src="assets/mark-green.svg" width="14" height="14" alt=""> Hypervisor & OS
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Rivanfirdausa123/bao-verdin-imx8mp-workspace"><b>bao-verdin-imx8mp-workspace</b></a>
       <p>Bao hypervisor workspace for the Toradex Verdin iMX8M Plus, with Linux and FreeRTOS guests.</p>
-      <sub>C · Buildroot · Arm</sub>
+      <sub><img src="assets/dot-green.svg" width="9" height="9" alt="">&nbsp; C · Buildroot · Arm</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Rivanfirdausa123/bao-demos"><b>bao-demos</b></a>
       <p>Bao demo setups: baremetal, Linux + FreeRTOS, Linux + Zephyr, Torizon OS + FreeRTOS.</p>
-      <sub>Makefile · FreeRTOS · Zephyr</sub>
+      <sub><img src="assets/dot-green.svg" width="9" height="9" alt="">&nbsp; Makefile · FreeRTOS · Zephyr</sub>
     </td>
   </tr>
 </table>
 
-### Automotive
+### <img src="assets/mark-blue.svg" width="14" height="14" alt=""> Automotive
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Rivanfirdausa123/instrument-cluster"><b>instrument-cluster</b></a>
       <p>Qt 6 / QML instrument cluster fed from SocketCAN and decoded with a custom DBC. Includes a driving simulator and BeamNG, LFS and ETS2 telemetry bridges.</p>
-      <sub>C++ · Qt 6 · SocketCAN</sub>
+      <sub><img src="assets/dot-blue.svg" width="9" height="9" alt="">&nbsp; C++ · Qt 6 · SocketCAN</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Rivanfirdausa123/climate-panel"><b>climate-panel</b></a>
       <p>Dual-zone HVAC climate control panel in Qt 6 / QML. Settings go out as CAN frames, and a simulated HVAC unit answers with the cabin temperature.</p>
-      <sub>C++ · Qt 6 · CAN</sub>
+      <sub><img src="assets/dot-blue.svg" width="9" height="9" alt="">&nbsp; C++ · Qt 6 · CAN</sub>
     </td>
   </tr>
 </table>
 
-### C/C++
+### <img src="assets/mark-green.svg" width="14" height="14" alt=""> C/C++
 
 <table>
   <tr>
     <td valign="top">
       <a href="https://github.com/Rivanfirdausa123/techcalc"><b>techcalc</b></a>
       <p>Desktop calculator for engineering students. Covers the things you keep looking up during labs: expressions with SI suffixes and resistor codes, number bases with a bit editor and IEEE 754 breakdown, unit conversion, and electronics helpers.</p>
-      <sub>C++17 · Dear ImGui · SDL2</sub>
+      <sub><img src="assets/dot-green.svg" width="9" height="9" alt="">&nbsp; C++17 · Dear ImGui · SDL2</sub>
     </td>
   </tr>
 </table>
 
-### Games
+### <img src="assets/mark-blue.svg" width="14" height="14" alt=""> Games
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Rivanfirdausa123/tetrisgame"><b>tetrisgame</b></a>
       <p>Falling-block puzzle game with SRS rotation, hold, ghost piece and a 7-bag randomizer. Pastel colors and a hand-made pixel font, no asset files.</p>
-      <sub>C++17 · SDL2</sub>
+      <sub><img src="assets/dot-blue.svg" width="9" height="9" alt="">&nbsp; C++17 · SDL2</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Rivanfirdausa123/catflap"><b>catflap</b></a>
       <p>One-button arcade game: help Mochi the ginger cat flap home past the scratching posts. Everything on screen is drawn in code.</p>
-      <sub>C++17 · SDL2</sub>
+      <sub><img src="assets/dot-blue.svg" width="9" height="9" alt="">&nbsp; C++17 · SDL2</sub>
     </td>
   </tr>
 </table>
