@@ -1,58 +1,77 @@
-<h2 align="center">Rivan Muhammad Firdausa</h2>
-<p align="center">Embedded engineer &nbsp;·&nbsp; C / C++ &nbsp;·&nbsp; RTOS &nbsp;·&nbsp; Embedded Linux</p>
+## Hi, I'm Rivan
+
+Embedded engineer working with microcontrollers, RTOS and embedded Linux, mostly in C and C++. Computer Engineering graduate from PENS (Politeknik Elektronika Negeri Surabaya).
+
+These days I'm exploring the Bao hypervisor on the Toradex Verdin iMX8M Plus. Outside of work I build automotive HMI demos in Qt and small games in C++.
+
+**Tools:** C, C++, STM32, FreeRTOS, Zephyr, Yocto, Buildroot, Arm, Qt/QML, CAN, CMake, Git, Bash  
+**Interests:** PCB design, robotics, IoT
 
 <br>
 
-I work with microcontrollers, RTOS and embedded Linux, and I like keeping my code close to the hardware. Computer Engineering graduate from PENS (Politeknik Elektronika Negeri Surabaya).
+### Hypervisor & OS
 
-### Currently
-
-Bringing up the [Bao hypervisor](https://github.com/bao-project/bao-hypervisor) on a Toradex Verdin iMX8M Plus, with Linux and FreeRTOS running side by side.
-
-- [bao-verdin-imx8mp-workspace](https://github.com/Rivanfirdausa123/bao-verdin-imx8mp-workspace) &nbsp;<sub>the workspace for the Verdin board, Linux + FreeRTOS guests</sub>
-- [bao-demos](https://github.com/Rivanfirdausa123/bao-demos) &nbsp;<sub>baremetal, Linux + FreeRTOS, Linux + Zephyr, Torizon OS + FreeRTOS</sub>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Rivanfirdausa123/bao-verdin-imx8mp-workspace"><b>bao-verdin-imx8mp-workspace</b></a>
+      <p>Bao hypervisor workspace for the Toradex Verdin iMX8M Plus, with Linux and FreeRTOS guests.</p>
+      <sub>C · Buildroot · Arm</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Rivanfirdausa123/bao-demos"><b>bao-demos</b></a>
+      <p>Bao demo setups: baremetal, Linux + FreeRTOS, Linux + Zephyr, Torizon OS + FreeRTOS.</p>
+      <sub>Makefile · FreeRTOS · Zephyr</sub>
+    </td>
+  </tr>
+</table>
 
 ### Automotive
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Rivanfirdausa123/instrument-cluster"><img src="https://raw.githubusercontent.com/Rivanfirdausa123/instrument-cluster/main/docs/driving.png" alt="instrument-cluster"></a>
-      <p><a href="https://github.com/Rivanfirdausa123/instrument-cluster"><b>instrument-cluster</b></a><br>
-      <sub>Qt 6 / QML cluster fed from SocketCAN with a custom DBC. Has a driving simulator and BeamNG, LFS and ETS2 bridges.</sub></p>
+      <a href="https://github.com/Rivanfirdausa123/instrument-cluster"><b>instrument-cluster</b></a>
+      <p>Qt 6 / QML instrument cluster fed from SocketCAN and decoded with a custom DBC. Includes a driving simulator and BeamNG, LFS and ETS2 telemetry bridges.</p>
+      <sub>C++ · Qt 6 · SocketCAN</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Rivanfirdausa123/climate-panel"><img src="https://raw.githubusercontent.com/Rivanfirdausa123/climate-panel/main/docs/auto.png" alt="climate-panel"></a>
-      <p><a href="https://github.com/Rivanfirdausa123/climate-panel"><b>climate-panel</b></a><br>
-      <sub>Dual-zone HVAC panel in Qt 6 / QML. Sends settings as CAN frames to a simulated HVAC unit.</sub></p>
+      <a href="https://github.com/Rivanfirdausa123/climate-panel"><b>climate-panel</b></a>
+      <p>Dual-zone HVAC climate control panel in Qt 6 / QML. Settings go out as CAN frames, and a simulated HVAC unit answers with the cabin temperature.</p>
+      <sub>C++ · Qt 6 · CAN</sub>
     </td>
   </tr>
 </table>
 
-### Side projects
+### C/C++
 
 <table>
   <tr>
-    <td align="center" valign="top">
-      <a href="https://github.com/Rivanfirdausa123/techcalc"><img src="https://raw.githubusercontent.com/Rivanfirdausa123/techcalc/main/docs/calculator.png" height="200" alt="techcalc"></a>
-      <p><a href="https://github.com/Rivanfirdausa123/techcalc"><b>techcalc</b></a><br><sub>engineering calculator · ImGui</sub></p>
-    </td>
-    <td align="center" valign="top">
-      <a href="https://github.com/Rivanfirdausa123/tetrisgame"><img src="https://raw.githubusercontent.com/Rivanfirdausa123/tetrisgame/main/docs/gameplay.png" height="200" alt="tetrisgame"></a>
-      <p><a href="https://github.com/Rivanfirdausa123/tetrisgame"><b>tetrisgame</b></a><br><sub>block puzzle · SDL2</sub></p>
-    </td>
-    <td align="center" valign="top">
-      <a href="https://github.com/Rivanfirdausa123/catflap"><img src="https://raw.githubusercontent.com/Rivanfirdausa123/catflap/main/docs/gameplay.png" height="200" alt="catflap"></a>
-      <p><a href="https://github.com/Rivanfirdausa123/catflap"><b>catflap</b></a><br><sub>one-button arcade · SDL2</sub></p>
+    <td valign="top">
+      <a href="https://github.com/Rivanfirdausa123/techcalc"><b>techcalc</b></a>
+      <p>Desktop calculator for engineering students. Covers the things you keep looking up during labs: expressions with SI suffixes and resistor codes, number bases with a bit editor and IEEE 754 breakdown, unit conversion, and electronics helpers.</p>
+      <sub>C++17 · Dear ImGui · SDL2</sub>
     </td>
   </tr>
 </table>
 
-### Tools
+### Games
 
-C, C++, STM32, FreeRTOS, Zephyr, Yocto, Buildroot, Arm, Qt/QML, CAN, CMake, Git, Bash.
-<br>Also into PCB design, robotics and IoT.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Rivanfirdausa123/tetrisgame"><b>tetrisgame</b></a>
+      <p>Falling-block puzzle game with SRS rotation, hold, ghost piece and a 7-bag randomizer. Pastel colors and a hand-made pixel font, no asset files.</p>
+      <sub>C++17 · SDL2</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Rivanfirdausa123/catflap"><b>catflap</b></a>
+      <p>One-button arcade game: help Mochi the ginger cat flap home past the scratching posts. Everything on screen is drawn in code.</p>
+      <sub>C++17 · SDL2</sub>
+    </td>
+  </tr>
+</table>
 
 <br>
 
-<p align="center"><sub>LinkedIn: Rivan Muhammad Firdausa</sub></p>
+<sub>LinkedIn: Rivan Muhammad Firdausa</sub>
