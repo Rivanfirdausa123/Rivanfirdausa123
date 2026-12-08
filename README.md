@@ -49,6 +49,13 @@ Embedded engineer who likes code that sits close to the hardware. Computer Engin
       <sub><img src="assets/dot-blue.svg" width="9" height="9" alt="">&nbsp; C++ · Qt 6 · CAN</sub>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/Rivanfirdausa123/car-core"><b>car-core</b></a>
+      <p>Portrait centre screen for the body functions: locks, windows, tailgate, mirrors, lamps and tyre pressures. Requests go to a simulated BCM over CAN, and it shares the bus with the cluster and the climate panel.</p>
+      <sub><img src="assets/dot-blue.svg" width="9" height="9" alt="">&nbsp; C++ · Qt 6 · SocketCAN</sub>
+    </td>
+  </tr>
 </table>
 
 ### <img src="assets/mark-green.svg" width="14" height="14" alt=""> C/C++
