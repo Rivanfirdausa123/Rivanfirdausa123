@@ -62,10 +62,15 @@ Embedded engineer who likes code that sits close to the hardware. Computer Engin
 
 <table>
   <tr>
-    <td valign="top">
+    <td width="50%" valign="top">
       <a href="https://github.com/Rivanfirdausa123/techcalc"><b>techcalc</b></a>
       <p>Desktop calculator for engineering students. Covers the things you keep looking up during labs: expressions with SI suffixes and resistor codes, number bases with a bit editor and IEEE 754 breakdown, unit conversion, and electronics helpers.</p>
       <sub><img src="assets/dot-green.svg" width="9" height="9" alt="">&nbsp; C++17 · Dear ImGui · SDL2</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Rivanfirdausa123/padcal"><b>padcal</b></a>
+      <p>Gamepad tester and calibrator for Linux. Reads the controller straight from evdev, re-centres the sticks, tightens the deadzone and writes the result back to the kernel, so every game picks it up. Works over Bluetooth or USB.</p>
+      <sub><img src="assets/dot-green.svg" width="9" height="9" alt="">&nbsp; C++17 · evdev · Dear ImGui</sub>
     </td>
   </tr>
 </table>
