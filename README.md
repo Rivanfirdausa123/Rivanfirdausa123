@@ -32,6 +32,13 @@ Embedded engineer who likes code that sits close to the hardware. Computer Engin
       <sub><img src="assets/dot-green.svg" width="9" height="9" alt="">&nbsp; Makefile · FreeRTOS · Zephyr</sub>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/Rivanfirdausa123/xen-gateway-lab"><b>xen-gateway-lab</b></a>
+      <p>Xen 4.20 inside QEMU/KVM with a Dom0 CAN gateway and an ECU guest on vcan. Frames cross the domains over virtual Ethernet, with ID filtering and rate limiting in Dom0, plus tests for scheduling latency, CPU contention, memory overhead and fault isolation.</p>
+      <sub><img src="assets/dot-green.svg" width="9" height="9" alt="">&nbsp; C · Xen · SocketCAN</sub>
+    </td>
+  </tr>
 </table>
 
 ### <img src="assets/mark-blue.svg" width="14" height="14" alt=""> Automotive
