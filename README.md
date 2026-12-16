@@ -80,6 +80,13 @@ Embedded engineer who likes code that sits close to the hardware. Computer Engin
       <sub><img src="assets/dot-green.svg" width="9" height="9" alt="">&nbsp; C++17 · evdev · Dear ImGui</sub>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/Rivanfirdausa123/tapline"><b>tapline</b></a>
+      <p>Terminal packet sniffer for Ethernet, Wi-Fi and CAN. Listens on several interfaces at once, filters by protocol, host, port or CAN id, and records to pcapng for Wireshark. Reads raw sockets, no libraries needed.</p>
+      <sub><img src="assets/dot-green.svg" width="9" height="9" alt="">&nbsp; C++17 · AF_PACKET · SocketCAN</sub>
+    </td>
+  </tr>
 </table>
 
 ### <img src="assets/mark-blue.svg" width="14" height="14" alt=""> Games
