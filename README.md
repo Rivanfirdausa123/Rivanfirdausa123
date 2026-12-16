@@ -57,10 +57,15 @@ Embedded engineer who likes code that sits close to the hardware. Computer Engin
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <a href="https://github.com/Rivanfirdausa123/car-core"><b>car-core</b></a>
       <p>Portrait centre screen for the body functions: locks, windows, tailgate, mirrors, lamps and tyre pressures. Requests go to a simulated BCM over CAN, and it shares the bus with the cluster and the climate panel.</p>
       <sub><img src="assets/dot-blue.svg" width="9" height="9" alt="">&nbsp; C++ · Qt 6 · SocketCAN</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Rivanfirdausa123/canseal"><b>canseal</b></a>
+      <p>Encryption and authentication for CAN and CAN FD messages, with a frame layout modelled on AUTOSAR SecOC. AES-128, CMAC and replay protection in a small C library without heap, plus a command line tool for SocketCAN.</p>
+      <sub><img src="assets/dot-blue.svg" width="9" height="9" alt="">&nbsp; C99 · C++17 · SocketCAN</sub>
     </td>
   </tr>
 </table>
