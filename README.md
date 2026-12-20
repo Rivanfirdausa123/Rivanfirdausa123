@@ -44,6 +44,13 @@ Embedded engineer who likes code that sits close to the hardware. Computer Engin
       <sub><img src="assets/dot-green.svg" width="9" height="9" alt="">&nbsp; C · Shell · QEMU · GDB</sub>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/Rivanfirdausa123/minikvm"><b>minikvm</b></a>
+      <p>A virtual machine monitor in about 250 lines of C on the raw KVM API. It creates the VM and vCPU through /dev/kvm, runs 113 bytes of real mode guest code and handles its port I/O as a console, no QEMU involved.</p>
+      <sub><img src="assets/dot-green.svg" width="9" height="9" alt="">&nbsp; C · KVM · x86 Assembly</sub>
+    </td>
+  </tr>
 </table>
 
 ### <img src="assets/mark-blue.svg" width="14" height="14" alt=""> Automotive
