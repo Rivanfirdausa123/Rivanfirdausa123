@@ -33,10 +33,15 @@ Embedded engineer who likes code that sits close to the hardware. Computer Engin
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <a href="https://github.com/Rivanfirdausa123/xen-gateway-lab"><b>xen-gateway-lab</b></a>
       <p>Xen 4.20 inside QEMU/KVM with a Dom0 CAN gateway and an ECU guest on vcan. Frames cross the domains over virtual Ethernet, with ID filtering and rate limiting in Dom0, plus tests for scheduling latency, CPU contention, memory overhead and fault isolation.</p>
       <sub><img src="assets/dot-green.svg" width="9" height="9" alt="">&nbsp; C · Xen · SocketCAN</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Rivanfirdausa123/kernelproject"><b>kernelproject</b></a>
+      <p>Linux 6.12 for x86_64, arm64 and riscv64 from one script: cross-built, booted in QEMU on a BusyBox initramfs and debugged line by line with gdb, module included. All three fit in about 430 MB.</p>
+      <sub><img src="assets/dot-green.svg" width="9" height="9" alt="">&nbsp; C · Shell · QEMU · GDB</sub>
     </td>
   </tr>
 </table>
